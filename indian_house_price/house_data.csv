@@ -1,0 +1,11 @@
+location,area_sqft,bhk,bathrooms,price
+Mumbai,1200,2,2,12000000
+Delhi,1500,3,3,15000000
+Bangalore,1100,2,1,10000000
+Chennai,1000,2,2,9000000
+Hyderabad,1800,3,3,18000000
+Pune,1300,2,2,11000000
+Kolkata,1400,3,2,9500000
+Delhi,1600,4,3,16000000
+Mumbai,2000,3,3,20000000
+Bangalore,1250,2,2,11500000
